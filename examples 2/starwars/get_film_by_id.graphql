@@ -1,0 +1,23 @@
+# Get a film by its ID
+query get_film_by_id($id: ID!) {
+    film(filmID: $id) {
+        title
+        director
+        releaseDate
+        speciesConnection {
+            species {
+                name
+                classification
+                homeworld {
+                    name
+                }
+            }
+        }
+        characterConnection {
+            characters {
+                id
+                name
+            }
+        }
+    }
+}
