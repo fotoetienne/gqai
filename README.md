@@ -1,6 +1,8 @@
 # gqai
 *graphql → ai*
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/fotoetienne/gqai)](https://archestra.ai/mcp-catalog/fotoetienne__gqai)
+
 **gqai** is a lightweight proxy that exposes GraphQL operations as
 [Model Context Protocol (MCP)](https://platform.openai.com/docs/guides/function-calling) tools for AI like
 Claude, Cursor, and ChatGPT.  
