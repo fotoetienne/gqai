@@ -226,6 +226,10 @@ This will execute the `get_film_by_id` tool with the provided arguments.
 }
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/fotoetienne-gqai).
+
 ## Development
 
 ### Prerequisites
